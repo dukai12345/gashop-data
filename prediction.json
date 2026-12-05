@@ -1,15 +1,15 @@
 {
   "version": 1,
   "source": "affordableenergy.ca/gas-prices/calgary",
-  "fetched_at": "2026-12-05T12:00:03Z",
+  "fetched_at": "2026-12-05T13:00:00Z",
   "days": [
     {
-      "date": "2026-12-03",
-      "label": "Thursday, December 3, 2026",
+      "date": "2026-12-06",
+      "label": "Sunday, December 6, 2026",
       "prices": {
-        "regular": 132.9,
-        "premium": 172.9,
-        "diesel": 189.9
+        "regular": 123.9,
+        "premium": 164.9,
+        "diesel": 174.9
       },
       "changes": {
         "regular": 0.0,
@@ -18,12 +18,12 @@
       }
     },
     {
-      "date": "2026-12-04",
-      "label": "Friday, December 4, 2026",
+      "date": "2026-12-07",
+      "label": "Monday, December 7, 2026",
       "prices": {
-        "regular": 130.9,
-        "premium": 170.9,
-        "diesel": 189.9
+        "regular": 123.9,
+        "premium": 164.9,
+        "diesel": 174.9
       },
       "changes": {
         "regular": 0.0,
@@ -32,12 +32,12 @@
       }
     },
     {
-      "date": "2026-12-05",
-      "label": "Saturday, December 5, 2026",
+      "date": "2026-12-08",
+      "label": "Tuesday, December 8, 2026",
       "prices": {
-        "regular": 127.9,
-        "premium": 167.9,
-        "diesel": 182.9
+        "regular": 123.9,
+        "premium": 164.9,
+        "diesel": 174.9
       },
       "changes": {
         "regular": 0.0,
